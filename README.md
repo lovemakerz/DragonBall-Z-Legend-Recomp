@@ -4,6 +4,9 @@
 
 An unofficial PC recompilation of *Dragon Ball Z Legends* for PlayStation, developed by **LoVeMaKeRz with AI assistance**. This repository distributes builds, documentation and launcher metadata. The original game is in Japanese.
 
+16:9 HD Style
+| ![16:9 HD Style](images/01.png)
+
 ## Play
 
 1. Download the Windows x64 ZIP or Linux x64 tar.gz from Releases. Extract it to a writable folder. Both builds include the .NET runtime and require OpenGL.
