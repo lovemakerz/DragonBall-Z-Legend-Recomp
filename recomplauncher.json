@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "DragonBall Z Legend Recomp",
+  "repo": "lovemakerz/DragonBall-Z-Legend-Recomp",
+  "inputs": [{
+    "id": "game",
+    "role": "game",
+    "label": "Japan (SLPS-00355) — select the .cue file with all .bin tracks alongside it",
+    "formats": [{"type": "file", "extensions": ["cue"]}],
+    "check": {"ids": ["SLPS-00355"]}
+  }],
+  "start": {
+    "program": ["DBZLegends.exe", "DBZLegends"],
+    "env": {"DBZ_CUE": "{input:game}"}
+  },
+  "saves": ["carda.sav", "cardb.sav"]
+}
