@@ -2,7 +2,20 @@
 
 [English](README.md) · [Téléchargements Windows et Linux](https://github.com/lovemakerz/DragonBall-Z-Legend-Recomp/releases/latest)
 
-Recompilation PC non officielle de *Dragon Ball Z Legends* sur PlayStation, développée par **LoVeMaKeRz avec l’assistance de l’IA**. Ce dépôt distribue les versions jouables, la documentation et les fichiers pour les lanceurs. Le jeu reste en japonais.
+Recompilation PC non officielle de *Dragon Ball Z Legends* sur PlayStation, développée par **LoVeMaKeRz avec l’assistance de l’IA**. Ce dépôt contient le [code source C#](src), les versions jouables, la documentation et les fichiers pour les lanceurs. Le jeu reste en japonais.
+
+## Compiler les sources
+
+Installez le SDK .NET 10 et Python 3.10 ou plus récent. Depuis la racine du dépôt, lancez les commandes suivantes. Le premier lancement nécessite un accès à NuGet.
+
+```sh
+dotnet run --project tests/Controls.csproj -c Release
+python3 build.py
+```
+
+Sous Windows, utilisez `py -3 build.py`. Les deux archives x64 et leurs sommes SHA-256 se trouvent dans `Releases/1.1.72/`. Décompressez celle de votre système et suivez les étapes ci-dessous. La compilation se fait sans disque.
+
+Le dépôt contient le [point d’entrée](src/Program.cs), les [modules C# générés et corrigés](src/generated), le [moteur RecompOne et son interface modifiés](src/runtime-local), les [ressources](assets) et les [tests](tests). Une régénération des modules écraserait les corrections locales. LICENSE-RecompOne couvre RecompOne. Les autres composants conservent leurs licences respectives.
 
 ## Jouer
 

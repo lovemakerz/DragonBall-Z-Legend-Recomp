@@ -1,0 +1,31 @@
+Dragon Ball Z Legends • Recomp by LoVeMaKeRz • SLPS-00355 (JP)
+
+FR
+Décompressez dans un dossier accessible en écriture. Placez une seule
+image CUE et toutes ses pistes BIN dans game/. Conservez les noms indiqués
+dans le CUE, majuscules comprises. Aucun disque fourni.
+Linux x64 avec bureau et OpenGL : ./Jouer.sh
+Windows x64 : DBZLegends.exe
+Échap ou Select + Start ouvre le menu. F11 change le plein écran.
+Conservez carda.sav, cardb.sav, settings.json et game/ lors des mises à jour.
+Pour sauter l’intro, remplacez 1 par 0 dans intro.txt.
+En cas d’erreur, consultez ERREUR_DEMARRAGE.log.
+
+EN
+Extract to a writable folder. Place one CUE and all matching BIN tracks
+in game/. Match filenames exactly, including case. No disc included.
+Run ./Jouer.sh on desktop Linux x64 with OpenGL or DBZLegends.exe on Windows x64.
+Esc or Select + Start opens the menu. F11 toggles fullscreen.
+Back up carda.sav, cardb.sav, settings.json and game/ before upgrading.
+Set intro.txt to 0 to skip the intro. See ERREUR_DEMARRAGE.log for startup errors.
+
+V180 • Start seul reste dans le jeu. Menu > Format des combats alterne entre
+4:3 et 16:9. Le choix est sauvegardé. F1 ouvre aussi le menu.
+Start alone goes to the game. Menu > Battle aspect ratio switches between
+4:3 and 16:9. Your choice is saved. F1 also opens the menu.
+
+LAB 1 • Test privé
+Test-Parois.sh ou Test-Parois.bat active le test des parois en 16:9.
+Jouer.sh ou DBZLegends.exe conserve le rendu V180. Cartes mémoire locales.
+Test-Parois.sh or Test-Parois.bat enables experimental 16:9 wall visibility.
+Use Jouer.sh or DBZLegends.exe for the V180 renderer.

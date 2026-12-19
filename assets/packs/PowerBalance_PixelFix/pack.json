@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "id": "dbz-legends-power-balance-fix-v143",
+  "name": "DBZ Legends - Power Balance (V143)",
+  "version": "1.0.2",
+  "description": "Exact corrected PNGs supplied by player for SLPS-00355",
+  "textures": [
+    {
+      "index": "bc8ebec9d3483e8d",
+      "clut": "7c07c6d4040a6dea",
+      "mode": "rgba",
+      "file": "textures/bc8ebec9d3483e8d_7c07c6d4040a6dea.png",
+      "filter": "nearest"
+    },
+    {
+      "index": "d1641680f3104c93",
+      "clut": "e179abec9451941f",
+      "mode": "rgba",
+      "file": "textures/d1641680f3104c93_e179abec9451941f.png",
+      "filter": "nearest"
+    }
+  ]
+}
